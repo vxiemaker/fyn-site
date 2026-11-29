@@ -571,7 +571,9 @@ body.menu-open { overflow: hidden; }
 .stepper.is-active .stepper__qty { color: #fff; }
 /* Phone: drop the label and give the stepper a full-width thumb target */
 @media (max-width: 620px) {
-  .card__add-label { display: none; }
+  /* only the label that sits beside a stepper; a sold-out or coming-soon
+     card has nothing else to say, so its line stays */
+  .card__add-label:not(:only-child) { display: none; }
   .card__add { margin-top: 0.7rem; }
   .stepper { width: 100%; justify-content: space-between; }
   .stepper__btn { width: 40px; height: 40px; }
