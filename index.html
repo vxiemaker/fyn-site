@@ -1214,13 +1214,11 @@ body.menu-open { overflow: hidden; }
   <nav class="mobile-menu__links" aria-label="Mobile">
     <a href="#cookies">The Cookies</a>
     <a href="#story">Our Story</a>
-    <a href="#gram">Gallery</a>
     <a href="#faq">Good to know</a>
     <a href="#receipt">Order</a>
     <a class="btn btn--red" href="#receipt">Reserve your box</a>
   </nav>
   <div class="mobile-menu__social">
-    <a id="menuIg" href="#" target="_blank" rel="noopener" aria-label="FYN on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg></a>
     <a id="menuWa" data-wa href="#" target="_blank" rel="noopener" aria-label="FYN on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/><path d="M12 2a10 10 0 0 0-8.6 15.06L2 22l5.06-1.33A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3 .79.8-2.93-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></a>
   </div>
   <p class="mobile-menu__note">Min 4 pcs &middot; Pre-order only</p>
@@ -1351,11 +1349,9 @@ body.menu-open { overflow: hidden; }
           </div>
           <p class="receipt__note" id="rNote" role="status" aria-live="polite">Min order 4 pcs</p>
           <p class="receipt__pay">Cash to the driver on delivery</p>
-          <p class="receipt__how" id="cartHow">We copy your order. Then paste it in our DMs.</p>
-<p class="receipt__how" id="cartHowInApp" hidden>We copy your order. Then close this page and paste it in our chat.</p>
+          <p class="receipt__how" id="cartHow">We open WhatsApp with your order already typed. You just tap send.</p>
           <div class="receipt__actions" id="cartActions">
-            <a class="btn btn--wa btn--block is-disabled" id="cartWa" data-wa href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
-            <button class="btn btn--red btn--block is-disabled" id="cartIg" type="button">Copy my order</button>
+            <button class="btn btn--red btn--block is-disabled" id="cartIg" type="button">Send my order on WhatsApp</button>
           </div>
 
           <!-- Step two. Hidden until they tap, then it is the only thing to
@@ -1363,16 +1359,13 @@ body.menu-open { overflow: hidden; }
                the page jumped straight to Instagram. -->
           <div class="sent" id="sentPanel" hidden>
             <p class="sent__head" id="sentHead">Your order is copied</p>
-            <p class="sent__sub" id="sentSub">Now open our DMs and paste it in. Hold down in the message box, then tap Paste.</p>
+            <p class="sent__sub" id="sentSub">WhatsApp is open with your order already typed. Just tap send.</p>
             <div class="sent__slip">
               <textarea class="sent__text" id="sentText" readonly rows="7" aria-label="Your order, ready to paste"></textarea>
               <span class="sent__mascot" aria-hidden="true"><svg class="sent__like" viewBox="0 0 114 132" aria-hidden="true"><path d="M57 118C20 92 6 70 6 48 6 26 22 12 38 12c10 0 17 6 19 12 2-6 9-12 19-12 16 0 32 14 32 36 0 22-14 44-51 70Z" fill="#ca3133" stroke="#100e0e" stroke-width="10" stroke-linejoin="round"/><path d="M26 40c0-10 6-16 14-16" fill="none" stroke="#efe6cb" stroke-width="8" stroke-linecap="round" opacity="0.85"/></svg></span>
               <span class="sent__stamp" aria-hidden="true">Copied</span>
             </div>
-            <p class="sent__inapp" id="sentInApp">
-              Go to our Instagram DMs, hold down in the message box and tap
-              <strong>Paste</strong>.
-            </p>
+            <a class="btn btn--wa btn--block" id="sentWa" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
             <div class="sent__row">
               <button class="sent__small" id="sentCopy" type="button">Copy again</button>
               <button class="sent__small" id="sentBack" type="button">Back to my box</button>
@@ -1460,47 +1453,6 @@ body.menu-open { overflow: hidden; }
     </div>
   </section>
 
-  <!-- ========================= FROM THE GRAM ========================= -->
-  <section class="section" id="gram" aria-labelledby="gramTitle">
-    <div class="rail rail--r" aria-hidden="true"><span>New York style &middot; Stuffed &middot; Lebanon &middot; @fyn.lb</span></div>
-      <div class="wordwall" aria-hidden="true"><div class="wordwall__inner">
-        <span>Follow @fyn.lb</span><span>Follow @fyn.lb</span><span>Follow @fyn.lb</span><span>Follow @fyn.lb</span><span>Follow @fyn.lb</span><span>Follow @fyn.lb</span>
-      </div></div>
-    <div class="container">
-      <div class="section__head section__head--center reveal r-cascade">
-        <p class="eyebrow eyebrow--center">Straight from the feed</p>
-        <h2 class="section__title" id="gramTitle">From the <span class="hl">gram</span></h2>
-        <p class="section__intro">New drops, new flavors and the odd bad joke. It all lands on Instagram first.</p>
-      </div>
-    </div>
-    <!-- The strip sits outside .container on purpose: it runs the full width
-         of the page while the words above and below keep their measure. -->
-    <div class="gram-marquee reveal">
-        <div class="gram-track">
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener"><img src="gram/g1.jpg" alt="FYN &quot;wanted&quot; poster featuring a chocolate chip cookie" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener"><img src="gram/g2.jpg" alt="Stack of FYN cookies with the caption his replies were dry, our cookies aren’t" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener"><img src="gram/g3.jpg" alt="NYK Double C cookie on a printed FYN backdrop" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener"><img src="gram/g4.jpg" alt="Molten NYK Double C cookies broken open" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener"><img src="gram/g5.jpg" alt="Dark chocolate FYN cookie topped with sea salt" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener"><img src="gram/g6.jpg" alt="Close-up of a fudgy FYN brownie cookie" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="gram/g1.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="gram/g2.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="gram/g3.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="gram/g4.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="gram/g5.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" /></a>
-          <a href="#" class="gram__item" data-ig target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="gram/g6.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" /></a>
-      </div>
-    </div>
-    <div class="container">
-      <div class="gram__cta reveal">
-        <a class="btn btn--ink" id="gramFollow" href="#" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>
-          Follow @fyn.lb
-        </a>
-      </div>
-    </div>
-  </section>
-
   <!-- ========================= ORDER ========================= -->
   <section class="section section--order section--cream2" id="order" aria-labelledby="orderTitle">
       <div class="wordwall" aria-hidden="true"><div class="wordwall__inner">
@@ -1515,19 +1467,11 @@ body.menu-open { overflow: hidden; }
 
 
       <div class="order__channels">
-        <div class="channel reveal reveal--left">
-          <div class="channel__icon channel__icon--ig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg></div>
-          <span class="channel__badge">Easiest way</span>
-          <h3>DM us on Instagram</h3>
-          <p>Slide into our DMs to reserve your box, same place you found us. See the latest drops on the grid and tell us what you want.</p>
-          <a class="btn btn--ink btn--block" id="igBtn" href="#" target="_blank" rel="noopener">Reserve via Instagram DM</a>
-        </div>
-
         <div class="channel reveal reveal--right" data-wa>
           <div class="channel__icon channel__icon--wa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/><path d="M12 2a10 10 0 0 0-8.6 15.06L2 22l5.06-1.33A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3 .79.8-2.93-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></div>
           <span class="channel__badge">Fast replies</span>
           <h3>Message on WhatsApp</h3>
-          <p>Prefer WhatsApp? Tap below for a pre-filled message. We’ll confirm your total and when it’ll be ready.</p>
+          <p>Tap below for a pre-filled message. We’ll confirm your total and when it’ll be ready.</p>
           <a class="btn btn--wa btn--block" id="waBtn" href="#" target="_blank" rel="noopener">Message on WhatsApp</a>
         </div>
       </div>
@@ -1576,7 +1520,7 @@ body.menu-open { overflow: hidden; }
         </details>
         <details>
           <summary>How do I actually order?</summary>
-          <p>Build your box on this page, add your name and where it is going, then tap <strong>Copy my order</strong>. Your whole order goes onto your clipboard and we show it to you. Then open our Instagram DMs, hold down in the message box, tap Paste, and send. We reply to confirm the total and the timing.</p>
+          <p>Build your box on this page, add your name and where it is going, then tap <strong>Send my order on WhatsApp</strong>. WhatsApp opens with your whole order already typed, so you just tap send. We reply to confirm the total and the timing.</p>
         </details>
         </div>
         <div class="faq__perf" aria-hidden="true"></div>
@@ -1636,7 +1580,6 @@ body.menu-open { overflow: hidden; }
     <div class="footer__mid">
       <p class="footer__tag">New York-style stuffed cookies, freshly baked in Lebanon. For those who value quality.</p>
       <div class="footer__social">
-          <a id="footIg" href="#" target="_blank" rel="noopener" aria-label="FYN on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg></a>
           <a id="footWa" data-wa href="#" target="_blank" rel="noopener" aria-label="FYN on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/><path d="M12 2a10 10 0 0 0-8.6 15.06L2 22l5.06-1.33A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3 .79.8-2.93-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></a>
         </div>
     </div>
@@ -1645,11 +1588,11 @@ body.menu-open { overflow: hidden; }
       <div><dt id="footDeliveryLabel">Delivery</dt><dd id="footDelivery">Tripoli &middot; Beirut</dd></div>
       <div><dt>Orders</dt><dd id="footHours">Pre-order &middot; Min 4 pcs</dd></div>
       <div><dt>Based in</dt><dd id="footLocation">Lebanon</dd></div>
-      <div><dt>Find us</dt><dd><a id="footIgText" href="#" target="_blank" rel="noopener" translate="no">@fyn.lb</a><span data-wa> &middot; <a id="footPhoneText" href="#" target="_blank" rel="noopener">WhatsApp</a></span></dd></div>
+      <div><dt>Find us</dt><dd><a id="footPhoneText" href="#" target="_blank" rel="noopener">WhatsApp</a></dd></div>
     </dl>
 
     <div class="footer__base">
-      <span>© <span id="year"></span> FYN · @fyn.lb  in Lebanon.</span>
+      <span>© <span id="year"></span> FYN · Baked in Lebanon.</span>
       <span>Freshly baked · Small batch · Pre-order</span>
     </div>
     <p class="footer__allergy">Allergy notice: please inform us of any allergies before ordering. Cookies may contain gluten, dairy, eggs and nuts.</p>
@@ -1689,7 +1632,7 @@ const CONFIG = {
      number was also taken out of the structured data at the bottom of this
      file, so add "telephone": "+96171297424" back beside "areaServed" if you
      want search engines to carry it again. */
-  SHOW_WHATSAPP:         false,
+  SHOW_WHATSAPP:         true,
 };
 
 /* ----------------------------------------------------------------------------
@@ -1752,7 +1695,6 @@ const igDmHref = `https://ig.me/m/${CONFIG.PLACEHOLDER_INSTAGRAM}`;
 [["waBtn",waHref],["igBtn",igDmHref],["menuIg",igHref],["menuWa",waHref],["footWa",waHref],["footIg",igHref],["footIgText",igHref],["footPhoneText",waHref]]
   .forEach(([id,href]) => { const el = document.getElementById(id); if (el) el.href = href; });
 
-document.getElementById("footIgText").textContent = "@" + CONFIG.PLACEHOLDER_INSTAGRAM;
 document.getElementById("footLocation").textContent = CONFIG.PLACEHOLDER_LOCATION;
 document.getElementById("footHours").textContent = CONFIG.PLACEHOLDER_HOURS;
 document.getElementById("year").textContent = new Date().getFullYear();
@@ -2112,15 +2054,6 @@ if (promoWrap) {
   });
 }
 
-/* Instagram's in-app browser identifies itself, and Facebook's carries FBAN
-   or FBAV. Used only to change wording, so a wrong guess costs nothing. */
-const inAppBrowser = /Instagram|FBAN|FBAV/i.test(navigator.userAgent || "");
-if (inAppBrowser) {
-  document.documentElement.classList.add("is-inapp");
-  const a = document.getElementById("cartHow"), b = document.getElementById("cartHowInApp");
-  if (a && b) { a.hidden = true; b.hidden = false; }
-}
-
 const sentPanel = document.getElementById("sentPanel");
 const cartActions = document.getElementById("cartActions");
 const cartHow = document.getElementById("cartHow");
@@ -2152,30 +2085,24 @@ cartIg.addEventListener("click", async () => {
   if (cartIg.classList.contains("is-disabled")) return;
   /* They have committed, so this is the moment worth keeping. */
   rememberMe();
-  const ok = await copyOrder();
+  /* The copy and the WhatsApp tab both have to start inside the tap itself:
+     Safari drops either one once an await has happened. copyOrder() writes
+     the text into the box and starts the copy before its first await, so the
+     link can be built from that text straight away. The copy is a backup;
+     wa.me puts the order in the message box on its own. */
+  const copying = copyOrder();
+  const wa = `https://wa.me/${CONFIG.PLACEHOLDER_PHONE}?text=${encodeURIComponent(sentText.value)}`;
+  document.getElementById("sentWa").href = wa;
+  const win = window.open(wa, "_blank");
+  if (win) win.opener = null;
+  const ok = await copying;
 
-
-  const head = document.getElementById("sentHead");
-  const sub = document.getElementById("sentSub");
-  head.classList.toggle("is-warn", !ok);
-  head.textContent = ok ? "Your order is copied" : "Copy this yourself";
-  /* A silent clipboard failure used to drop them into the DM with nothing.
-     Now the text is on screen either way, so there is no dead end. */
-  const inApp = document.getElementById("sentInApp");
-  inApp.innerHTML = inAppBrowser
-    ? 'Close this page with the <strong>X</strong> at the top, open our chat, and paste it there.'
-    : 'Go to our Instagram DMs, hold down in the message box and tap <strong>Paste</strong>.';
-  if (inAppBrowser) {
-    /* They arrived from the bio link, so they are already in the app and the
-       page cannot usefully "open Instagram" from inside it. */
-    sub.textContent = ok
-      ? "Hold down in the message box and tap Paste."
-      : "Your phone would not let us copy it. Select the text below and copy it by hand first.";
-  } else {
-    sub.textContent = ok
-      ? "Now open our DMs and paste it in. Hold down in the message box, then tap Paste."
-      : "Your phone would not let us copy it. Select the text below and copy it, then open our DMs and paste it.";
-  }
+  document.getElementById("sentHead").textContent = ok ? "Your order is copied" : "Your order is ready";
+  /* A blocked popup is the one way this can stall, so it gets its own line
+     pointing at the green button, which is an ordinary link and always works. */
+  document.getElementById("sentSub").textContent = win
+    ? "WhatsApp is open with your order already typed. Just tap send."
+    : "Tap the green button to open WhatsApp with your order already typed, then tap send.";
   cartActions.hidden = true;
   cartHow.hidden = true;
   sentPanel.hidden = false;
@@ -2184,7 +2111,6 @@ cartIg.addEventListener("click", async () => {
   sentPanel.classList.remove("is-stamped");
   if (ok && !reduceMotion) { void sentPanel.offsetWidth; sentPanel.classList.add("is-stamped"); }
   sentPanel.scrollIntoView({ block: "center", behavior: reduceMotion ? "auto" : "smooth" });
-  if (!ok) { sentText.focus(); sentText.select(); }
 });
 
 document.getElementById("sentCopy").addEventListener("click", async () => {
